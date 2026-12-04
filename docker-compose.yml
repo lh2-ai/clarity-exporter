@@ -1,0 +1,6 @@
+services:
+  clarity-export:
+    build: .
+    env_file: .env          # CLARITY_API_TOKEN=... or CLARITY_TOKEN_<NAME>=...
+    volumes:
+      - ./data:/data
